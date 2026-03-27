@@ -41,14 +41,10 @@ install_bins() {
 }
 
 install_mise_tools() {
-  section "Installing Ruby + Node..."
+  section "Installing Node..."
   eval "$(mise activate bash)" 2>/dev/null || true
 
   mise use -g node
-
-  mise settings set ruby.compile false
-  mise settings set idiomatic_version_file_enable_tools ruby
-  mise use -g ruby
 
   export PATH="$HOME/.local/share/mise/shims:$PATH"
 }
@@ -119,7 +115,7 @@ run_installation() {
   install_configs
   install_bins
 
-  # Mise tooling
+  # Node tooling via mise
   install_mise_tools
 
   # NPM tools (installed after mise provides node)

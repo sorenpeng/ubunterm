@@ -19,7 +19,7 @@ curl -fsSL https://raw.githubusercontent.com/sorenpeng/ubunterm/main/install.sh 
 - **Shell**: Bash with starship prompt, fzf, eza, zoxide
 - **Terminal**: tmux (auto-starts on login)
 - **Editors**: Neovim (LazyVim), opencode, claude-code
-- **Dev tools**: mise (Ruby + Node), docker, github-cli, lazygit, lazydocker
+- **Dev tools**: mise (Node), docker, github-cli, lazygit, lazydocker
 - **Networking**: SSH, Tailscale
 - **System**: btop, jq, tldr, man-db
 
