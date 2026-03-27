@@ -25,17 +25,10 @@ install_configs() {
   section "Installing configs..."
   mkdir -p "$HOME/.config"
   cp -Rf "$INSTALLER_DIR/config/"* "$HOME/.config/"
+  cp -f "$INSTALLER_DIR/.bashrc" "$HOME/.bashrc"
   echo "✓ Neovim"
   echo "✓ Starship"
-
-  if ! grep -q "if \[\[ -z \$TMUX \]\]" "$HOME/.bashrc" 2>/dev/null; then
-    cat >>"$HOME/.bashrc" <<'EOF'
-if [[ -z $TMUX ]]; then
-  t
-fi
-EOF
-    echo "✓ Tmux auto-start"
-  fi
+  echo "✓ Bash config"
 }
 
 install_bins() {
@@ -44,7 +37,6 @@ install_bins() {
   cp -Rf "$INSTALLER_DIR/bin/"* "$HOME/.local/bin/"
   chmod +x "$HOME/.local/bin/"*
   echo "✓ ubunterm-ssh"
-  echo "✓ ubunterm-theme"
   echo "✓ ubunterm-refresh"
 }
 

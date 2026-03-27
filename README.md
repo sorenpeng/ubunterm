@@ -26,7 +26,6 @@ curl -fsSL https://raw.githubusercontent.com/sorenpeng/ubunterm/main/install.sh 
 ## Utilities
 
 - `ubunterm-ssh` - Add SSH public key and optionally disable password auth
-- `ubunterm-theme` - Interactive Neovim theme selector (16 themes)
 - `ubunterm-refresh` - Reinstall Ubunterm with latest defaults
 
 ## Interactive prompts
