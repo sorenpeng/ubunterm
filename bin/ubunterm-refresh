@@ -1,0 +1,7 @@
+#!/bin/bash
+
+# Reinstalls Ubunterm with missing packages and default configs.
+
+if gum confirm "Refresh Ubunterm (including overwriting configs)?"; then
+  curl -fsSL https://raw.githubusercontent.com/sorenpeng/ubunterm/main/install.sh | bash
+fi
